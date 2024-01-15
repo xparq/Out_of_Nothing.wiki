@@ -1,6 +1,6 @@
-_(OK, maybe I shouldn't use this lame wiki, as this editor here seems to be dumber than the one used for issue comments! :-o )_
+_(WARNING TO SELF: I shouldn't use this wiki for anything serious, as this editor + the wiki engine here is still way too restrictive, and would likely trap & choke a set of docs actually being grown here!)_
 
-Old remark from an old README version, for digesting:
+Old remark from an old README, for digesting:
 
 ...Still not clear, what the hell these steerable giant planets should do to each other. :)
 Should it be a game (e.g. multiplayer, slingshotting moons at each other, placing balls
